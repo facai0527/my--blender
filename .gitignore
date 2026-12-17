@@ -1,0 +1,6 @@
+# Local Python bytecode, including modules imported by Blender
+__pycache__/
+*.py[cod]
+
+# Blender's automatic backup files (named stages in versions/ are tracked)
+*.blend[0-9]*

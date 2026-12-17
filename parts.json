@@ -1,0 +1,47 @@
+{
+  "unit": "m",
+  "height": 1.0,
+  "source": "reference/黏土角色-建模三视图.png",
+  "raster": [1536,1024],
+  "views": {"front_center":331,"side_center":766,"back_center":1205,"top":23,"floor":1003},
+  "coordinates": "Working points = [front horizontal offset, right view column, row] px. World = [x,y-766,1003-row]/980 m. +Z up, front -Y. Joint centers are estimated, +/- x mirrored.",
+  "metres_per_pixel": 0.0010204081632653062,
+  "heads_including_hair": 4.395,
+  "dimensions_px": {
+    "hair_head_WHD":[193,223,206],
+    "face_excluding_ears_W_at_row205":106,
+    "skull_estimate_WHD":[124,188,152],
+    "ear_span":175,"neck_width":59,
+    "shoulder_seams":224,"torso_shoulder_to_band":263,"jacket_chest_WD":[198,149],
+    "jacket_hem_WD":[213,174],"sleeve_W":[70,75,64],"shoulder_to_wrist":258,
+    "hand_height":101,"trouser_crotch_to_hem":320,"thigh_WD":[95,117],"knee_WD":[88,106],
+    "leg_opening_WD":[82,98],"shoe_LWH":[168,79,75]
+  },
+  "facial_landmarks_px": {
+    "brow_peak":[31,697,123],"eye_estimate":[30,703,155],"frame_center":[32,692,160],
+    "nose_tip":[0,677,180],"nose_base":[0,691,191],"mouth_corner":[23,699,209],
+    "lip_center":[0,689,210],"chin":[0,711,246],"ear_center":[71,784,177]
+  },
+  "joint_estimates_px": {
+    "occiput":[0,770,221],"neck":[0,777,276],"shoulder":[100,782,318],
+    "elbow":[143,782,445],"wrist":[187,752,559],"knuckles":[206,740,599],
+    "hip":[43,762,577],"knee":[58,762,751],"ankle":[66,773,938],"toe":[79,673,980]
+  },
+  "construction_estimates_px": {"denim_shell":2.6,"shirt_shell":1.8,"eyewear_rim":4.5,"sole":20},
+  "stages":["01_body_blockout","02_head_sculpt","03_hair_glasses","04_clothing","05_complete_gray_model"],
+  "selected_passes":["11","23","31","42","53"],
+  "readback": {
+    "file":"models/05_complete_gray_model.blend",
+    "version":"Blender 5.2.2 LTS",
+    "evaluated_height_m":1.00000417,
+    "mesh_objects":255,
+    "hair_locks":145,
+    "eyewear_meshes":9,
+    "evaluated_polygons":944036,
+    "meshes_with_nonmanifold_edges":0,
+    "negative_signed_volumes":0,
+    "width_samples_per_view":32,
+    "mean_absolute_outer_span_error_px":{"front":2.81,"right":3.41,"back":4.12},
+    "reference_sha256":{"png":"BE3350A819CF471F6C1671D8F8673E2CE3BA933D0508C9162303A1C686B680DC","blend":"F856972452D4B494223914AB2E428107C41EB5E184AB591C3075ED5240BEEAF0"}
+  }
+}
